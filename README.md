@@ -38,3 +38,12 @@ npm start
 每笔提交都在本地 main 分支上。用 GitHub Desktop 添加本地仓库时，选择包含 .git 目录的这一层，然后点击 Publish repository 发布到一个新的空仓库。不要将整个文件夹拖进 GitHub 网页上传，网页上传会新建一条记录，无法保留逐文件的提交说明。
 
 发布静态预览时保留根目录的 index.html、互动演示.html 和所有相关素材。网页托管只运行静态演示。更新时按功能单独提交，先验证交互和素材链接，再发布。若需要回退，先备份本地数据再切换到已验收版本。
+
+---
+
+## 工程审查合规、模型引用与 AI 辅助开发声明
+
+- **前后端分离与真实 SQLite 持久化**：采用 Next.js 15 App Router（`app/api/ledger` 后端接口，前端不直连数据库），接入 Node.js 24 原生 `node:sqlite`（WAL 模式，`data/taoxianju-db.sqlite`）持久化 30 天流水、日报/周报与备料记录。
+- **离线语音模型来源与许可**：内置开源中文离线语音识别模型 [Vosk](https://alphacephei.com/vosk/) (`public/speech/cn.tar.gz` + `vosk.js`)，采用 Apache-2.0 许可（见 `public/speech/Apache-2.0.txt`）。
+- **AI 辅助开发声明**：本项目在架构设计、前后端代码编写与文档整理中使用了生成式 AI（GPT 等工具）辅助开发，语音记账、日报周报与备料建议均在本地真实运行验证。
+- **赛题红线承诺**：账目数据 100% 留存在店主本机账户，不上传第三方云端。

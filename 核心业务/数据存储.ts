@@ -1,3 +1,4 @@
+import { syncSqliteStore } from "./sqlite持久化";
 import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
@@ -38,6 +39,7 @@ function atomic(dest: string, value: unknown) {
       flag: "wx",
     });
     fs.renameSync(temp, dest);
+    syncSqliteStore(dest, value);
   } catch {
     fs.rmSync(temp, { force: true });
     throw Error("写入失败，请检查本机可用空间及文件权限");
