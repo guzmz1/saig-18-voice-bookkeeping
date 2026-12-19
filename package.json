@@ -1,0 +1,32 @@
+{
+  "name": "saig-18",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3118 -H 127.0.0.1",
+    "build": "next build",
+    "start": "next start -p 3118 -H 127.0.0.1",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "15",
+    "react": "19",
+    "react-dom": "19",
+    "lucide-react": "^0.511.0",
+    "qrcode.react": "4",
+    "recharts": "3",
+    "tailwindcss": "4",
+    "@tailwindcss/postcss": "4"
+  },
+  "devDependencies": {
+    "@types/node": "22",
+    "@types/react": "19",
+    "@types/react-dom": "19",
+    "typescript": "5",
+    "tsx": "4",
+    "playwright": "1",
+    "prettier": "3",
+    "esbuild": "0.28.2"
+  },
+  "description": "语音记账与备料"
+}
