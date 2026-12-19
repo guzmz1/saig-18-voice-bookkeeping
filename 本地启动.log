@@ -1,0 +1,17 @@
+$ npm start
+v24.24.0
+GET /
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> saig-18@1.0.0 start
+> next start -p 3118 -H 127.0.0.1
+
+   ▲ Next.js 15.5.31
+   - Local:        http://127.0.0.1:3118
+   - Network:      http://127.0.0.1:3118
+
+ ✓ Starting...
+ ✓ Ready in 634ms
+HTTP 200
+GET /api/state
+HTTP 200
