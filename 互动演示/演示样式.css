@@ -1,0 +1,103 @@
+.demoNotice {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 15px 0;
+  color: #586960;
+  font-size: 13px;
+}
+.demoNotice strong {
+  white-space: nowrap;
+  background: #e4ebda;
+  color: #185441;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+.showroom > div {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+  margin: 20px 0;
+}
+.showroom > div button {
+  grid-column: span 2;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+}
+.showroom > div button:nth-child(n + 4) {
+  grid-column: span 3;
+}
+.showroom img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.showroom dialog {
+  margin: auto;
+  border-radius: 16px;
+  padding: 10px;
+  max-width: min(96vw, 1200px);
+  max-height: 95vh;
+}
+.showroom dialog::backdrop {
+  background: #0b2922ce;
+}
+.showroom dialog button {
+  position: sticky;
+  top: 0;
+  float: right;
+  z-index: 2;
+}
+footer {
+  margin: 32px 0 0;
+  text-align: center;
+  font-size: 13px;
+  color: #607469;
+}
+header nav {
+  flex-wrap: wrap;
+}
+header nav button {
+  padding: 8px;
+}
+header nav small {
+  display: none;
+}
+@media (max-width: 1280px) {
+  header nav {
+    order: 4;
+    flex-basis: 100%;
+  }
+  .brand {
+    flex: 1;
+  }
+}
+@media (max-width: 760px) {
+  header nav {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3px;
+  }
+  header nav button {
+    font-size: 13px;
+    flex-direction: row;
+    gap: 3px;
+    padding: 8px 2px;
+  }
+  header nav button .alertCount {
+    position: static;
+    line-height: 16px;
+    padding: 0 4px;
+  }
+  .demoNotice {
+    font-size: 11px;
+  }
+  .showroom > div {
+    display: block;
+  }
+  .showroom > div button {
+    margin-bottom: 15px;
+    width: 100%;
+  }
+}
